@@ -1,17 +1,13 @@
-[
-  {
-    "datetime": 0,
-    "type": "OFFICIAL",
-    "version": "REPLACE_WITH_ROM_VERSION",
-    "files": [
-      {
-        "filename": "REPLACE_WITH_ZIP_FILENAME.zip",
-        "os_patch_level": "REPLACE_WITH_PATCH_LEVEL",
-        "os_sdk_level": 0,
-        "sha256": "REPLACE_WITH_SHA256_OF_ZIP",
-        "size": 0,
-        "url": "REPLACE_WITH_DIRECT_DOWNLOAD_LINK"
-      }
-    ]
-  }
-]
+{
+  "response": [
+    {
+      "datetime": 1765300000,
+      "filename": "MistOS-5.2-Stable-17.0-GAPPS-20261209-1720-a13-UNOFFICIAL.zip",
+      "id": "SHA256_OF_THE_ZIP",
+      "romtype": "UNOFFICIAL",
+      "size": 1234567890,
+      "url": "",
+      "version": "5.2"
+    }
+  ]
+}
